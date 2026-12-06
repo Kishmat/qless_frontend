@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403469976632",
+    "project_id": "qless-7966b",
+    "storage_bucket": "qless-7966b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403469976632:android:484a65d83eda77744012cd",
+        "android_client_info": {
+          "package_name": "com.example.qless"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv43x_BBB5aRH9VC_B2tKJyJA6bVw1oTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
