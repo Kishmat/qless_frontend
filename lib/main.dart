@@ -13,7 +13,7 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 import 'services/auth_session_service.dart';
 import 'services/token_storage.dart';
-import 'data/push_notification_service.dart';
+import 'services/push_notification_service.dart';
 
 import 'theme/app_theme.dart';
 

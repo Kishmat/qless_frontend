@@ -9,7 +9,7 @@ import 'register_screen.dart';
 import '../customer/customer_shell.dart';
 import '../business/business_shell.dart';
 import '../business/business_application_status_screen.dart';
-import '../../data/push_notification_service.dart';
+import '../../services/push_notification_service.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});

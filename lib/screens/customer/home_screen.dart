@@ -9,7 +9,7 @@ import '../auth/login_screen.dart';
 import 'business_details_screen.dart';
 import 'qr_scanner_screen.dart';
 import '../../widgets/refreshable_tab.dart';
-import '../../data/push_notification_service.dart';
+import '../../services/push_notification_service.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

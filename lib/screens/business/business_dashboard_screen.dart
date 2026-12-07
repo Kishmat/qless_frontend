@@ -6,7 +6,7 @@ import '../../services/token_storage.dart';
 import '../../theme/app_theme.dart';
 import '../auth/login_screen.dart';
 import '../../widgets/refreshable_tab.dart';
-import '../../data/push_notification_service.dart';
+import '../../services/push_notification_service.dart';
 class BusinessDashboardScreen extends StatefulWidget {
   const BusinessDashboardScreen({
     super.key,

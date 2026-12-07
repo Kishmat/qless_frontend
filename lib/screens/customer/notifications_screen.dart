@@ -1,7 +1,7 @@
 
 import 'package:flutter/material.dart';
 
-import '../../data/notification_service.dart';
+import '../../services/notification_service.dart';
 import '../../models/app_notification.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/refreshable_tab.dart';
